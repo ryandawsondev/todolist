@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "7bcf72d4-d9bb-4c36-ab33-896f5e973029"
+      }
+    },
+    "owner": "meal-mate"
   }
 }
